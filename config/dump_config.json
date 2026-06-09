@@ -1,0 +1,82 @@
+{
+  "grid": {
+    "cell_size": 2.0,
+    "width_cells": 60,
+    "height_cells": 50
+  },
+  "dump_polygon": {
+    "vertices": [
+      [20, 10], [90, 8], [115, 25], [118, 60],
+      [100, 88], [60, 95], [25, 90], [5, 65], [8, 30]
+    ],
+    "entry_corridor": {
+      "start": [20, 10],
+      "end":   [35, 25],
+      "width": 10
+    },
+    "exit_corridor": {
+      "start": [90, 8],
+      "end":   [75, 22],
+      "width": 10
+    },
+    "haul_road": {
+      "start": [0, 10],
+      "end":   [20, 10]
+    },
+    "exit_road": {
+      "start": [90, 8],
+      "end":   [118, 8]
+    },
+    "dump_lane": {
+      "entry_world":  [60, 12],
+      "far_end_world":[60, 88],
+      "width_cells":  2
+    }
+  },
+  "regions": [
+    {"id": "A", "center": [35, 40], "radius": 20},
+    {"id": "B", "center": [70, 35], "radius": 20},
+    {"id": "C", "center": [60, 70], "radius": 20}
+  ],
+  "trucks": [
+    {
+      "id": "T01",
+      "payload_tonnes": 90,
+      "width_m": 7.0,
+      "length_m": 12.0,
+      "turning_radius_m": 15.0,
+      "speed_cells_per_step": 1,
+      "color": [255, 200, 50]
+    },
+    {
+      "id": "T02",
+      "payload_tonnes": 120,
+      "width_m": 8.5,
+      "length_m": 14.0,
+      "turning_radius_m": 18.0,
+      "speed_cells_per_step": 1,
+      "color": [80, 200, 255]
+    },
+    {
+      "id": "T03",
+      "payload_tonnes": 60,
+      "width_m": 6.0,
+      "length_m": 10.0,
+      "turning_radius_m": 12.0,
+      "speed_cells_per_step": 1,
+      "color": [180, 255, 100]
+    }
+  ],
+  "simulation": {
+    "max_steps": 99999,
+    "dump_radius_cells": 3,
+    "dump_height_increase": 2.5,
+    "reservation_expiry_steps": 80,
+    "step_interval_seconds": 0.15
+  },
+  "safezone": {
+    "cooldown_steps": 20,
+    "max_slope_degrees": 25.0,
+    "max_pile_height": 18.0
+  }
+}

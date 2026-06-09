@@ -1,0 +1,14 @@
+# DumpIQ V2 — Python Dependencies
+
+# ── Web Framework ──────────────────────────────────────────────────────────────
+flask>=3.0.0                # HTTP server & REST API
+flask-socketio>=5.3.0       # SocketIO support for real-time state broadcast
+flask-cors>=4.0.0           # Cross-Origin Resource Sharing (allows browser access)
+simple-websocket>=1.0.0     # Required WebSocket transport for flask-socketio
+
+# ── HTTP Client ────────────────────────────────────────────────────────────────
+requests>=2.31.0            # Truck Agent Server → DumpMap Server HTTP calls
+
+# ── Numerical / Geometry ───────────────────────────────────────────────────────
+numpy>=1.26.0               # Grid arrays, height map, occupancy matrix
+shapely>=2.0.0              # Polygon containment checks (dump polygon boundary)
